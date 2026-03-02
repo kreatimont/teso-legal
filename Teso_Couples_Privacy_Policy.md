@@ -144,7 +144,7 @@ You may request deletion of your account and associated data at any time
 
 ## 8. Children's Privacy
 
-The App is not intended for individuals under the age of 18. We do not
+The App is not intended for individuals under the age of 16. We do not
 knowingly collect personal information from children.
 
 ------------------------------------------------------------------------
@@ -160,7 +160,7 @@ Depending on your location, you may have rights including:
 
 To exercise these rights, contact us at:
 
-**Email:** client.book.helper@gmail.com
+**Email:** nadtoka.o.work@gmail.com
 
 ------------------------------------------------------------------------
 
